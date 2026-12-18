@@ -2,8 +2,9 @@
 import os
 
 LINE = (
-    "At midnight I opened the fridge without a sound, and the dog, "
-    "who has never once heard his own name, arrived before the light did."
+    "At midnight I opened the fridge, found a Tupperware marked "
+    '"DO NOT EAT" in my own handwriting, and ate it anyway, '
+    "because I know that guy and he's all talk."
 )
 
 
